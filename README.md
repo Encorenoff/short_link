@@ -29,13 +29,3 @@ short_link/
 ```
 
 Проект полностью статический (без сборщиков) и использует относительные пути для корректной работы на GitHub Pages.
-
-## Загрузка на GitHub
-
-```bash
-git add .
-git commit -m "Add custom 3D prism, iOS 27 expanding menus, and glass shard particles"
-git push origin main
-```
-
-Либо загрузите `index.html`, папки `assets/`, `css/`, `js/` и `README.md` напрямую через веб-интерфейс репозитория (**Add file → Upload files**).
